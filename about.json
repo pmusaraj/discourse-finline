@@ -1,0 +1,21 @@
+{
+  "name": "Payway fintech inspired",
+  "about_url": "https://dribbble.com/shots/27350209-Saas-Fintech-Website-Design",
+  "license_url": null,
+  "component": false,
+  "authors": "Penar Musaraj",
+  "color_schemes": {
+    "Payway fintech light": {
+      "primary": "07130D",
+      "secondary": "FFFFFF",
+      "tertiary": "0B6B3A",
+      "quaternary": "14A15F",
+      "header_background": "F5F8F6",
+      "header_primary": "07130D",
+      "highlight": "DFF4E8",
+      "danger": "D94B4B",
+      "success": "14A15F",
+      "love": "E85D75"
+    }
+  }
+}
