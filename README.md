@@ -9,3 +9,5 @@
 - Pastel category/card accents
 - Pill buttons, tags, and nav states
 - Minimal CSS-only adaptation using Discourse variables/custom properties
+
+Built using the Hermes engine and GPT 5.5
